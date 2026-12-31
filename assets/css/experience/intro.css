@@ -455,3 +455,22 @@ body > .site-footer {
 }
 
 .intro-role:empty { display: none; }
+
+/* --------------------------------------------------------------------------
+   Phones and tablets: large animated blurs make some mobile GPUs flicker,
+   so keep the look but drop the expensive effects.
+   -------------------------------------------------------------------------- */
+@media (max-width: 820px), (pointer: coarse) {
+  html.intro-open body > :not(.intro):not(.fx-canvas):not(.music-dock):not(.season-toggle) {
+    filter: none;
+    transform: none;
+  }
+  body > .site-header,
+  body > main,
+  body > .site-footer { transition: none; }
+  .intro.is-leaving { filter: none; }
+  .intro-orb { animation: none; }
+  .intro-code { display: none; }
+  .hero::before,
+  .bubble-field .bubble { animation: none; }
+}

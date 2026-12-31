@@ -25,8 +25,8 @@ window.SITE_CONFIG = {
   professionalEmail: "luciaes.dev@gmail.com",
   linkedInUrl: "https://www.linkedin.com/in/luciaes-dev/",
   cvPdfUrls: {
-    en: "assets/files/Lucia-Esteban-CV-EN.pdf?v=202612311400",
-    es: "assets/files/Lucia-Esteban-CV-ES.pdf?v=202612311400",
+    en: "assets/files/Lucia-Esteban-CV-EN.pdf?v=202612311335",
+    es: "assets/files/Lucia-Esteban-CV-ES.pdf?v=202612311335",
   },
 
   /**
