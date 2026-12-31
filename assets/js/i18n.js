@@ -61,7 +61,7 @@ window.TRANSLATIONS = {
         items: [
           "Data migrations",
           "Development of a project management module",
-          "HR APIs",
+          "HR, project and invoicing APIs",
           "Delivery note and sales reports",
           "Ledger entry data management",
           "Electronic invoicing",
@@ -241,7 +241,7 @@ window.TRANSLATIONS = {
         items: [
           "Migración de datos",
           "Desarrollo de un módulo de gestión de proyectos",
-          "APIs de RR. HH.",
+          "APIs de RR. HH., proyectos y facturación",
           "Informes de albaranes y ventas",
           "Gestión de datos de movimientos contables",
           "Facturación electrónica",
