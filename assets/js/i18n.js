@@ -59,6 +59,7 @@ window.TRANSLATIONS = {
       work: {
         title: "Some of the things I have done",
         items: [
+          "New projects, re-implementations, go-lives and incidents",
           "Data migrations",
           "Development of a project management module",
           "HR, project and invoicing APIs",
@@ -239,6 +240,7 @@ window.TRANSLATIONS = {
       work: {
         title: "Algunas cosas que he hecho",
         items: [
+          "Proyectos nuevos, reimplantaciones, arranques e incidencias",
           "Migración de datos",
           "Desarrollo de un módulo de gestión de proyectos",
           "APIs de RR. HH., proyectos y facturación",
