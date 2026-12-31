@@ -70,7 +70,7 @@ window.TRANSLATIONS = {
       },
       core: {
         title: "What I work with",
-        items: ["Programming", "Working with data", "Reports", "Business processes", "SQL", "Excel", "Git"],
+        items: ["Programming", "Working with data", "Data import and export", "Reports (RDLC, Excel)", "ERP and business processes", "APIs", "SQL", "Excel", "Docker", "Git"],
       },
       professional: {
         title: "What I enjoy most",
@@ -250,7 +250,7 @@ window.TRANSLATIONS = {
       },
       core: {
         title: "Lo que manejo",
-        items: ["Programación", "Trabajo con datos", "Informes", "Procesos de empresa", "SQL", "Excel", "Git"],
+        items: ["Programación", "Trabajo con datos", "Importación y exportación de datos", "Informes (RDLC, Excel)", "ERP y procesos de empresa", "APIs", "SQL", "Excel", "Docker", "Git"],
       },
       professional: {
         title: "Lo que más disfruto",
