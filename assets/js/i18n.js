@@ -55,7 +55,7 @@ window.TRANSLATIONS = {
       title: "What I can do",
       introBeforeDuration: "I have been working as a Microsoft Dynamics 365 Business Central developer for ",
       introAfterDuration:
-        ". Business Central is an ERP system: software that brings a company's day-to-day operations together, from sales and purchasing to invoicing, projects, human resources and accounting. It has given me a solid grasp of how a business works and how its departments connect, and I'd be happy to build on that and specialize further if a role calls for it. My current job is in programming, but that isn't all I can do.",
+        ". Business Central is an ERP system: software that brings a company's day-to-day operations together, from sales and purchasing to invoicing, projects, human resources and accounting. Working with it has given me a basic knowledge of those areas and of how they connect, and I'd be happy to build on that and specialize further if a role calls for it. My current job is in programming, but that isn't all I can do.",
       work: {
         title: "Some of the things I have done",
         items: [
@@ -63,7 +63,7 @@ window.TRANSLATIONS = {
           "Development of a project management module",
           "HR, project and invoicing APIs",
           "Delivery note and sales reports",
-          "Ledger entry data management",
+          "Work with accounting entries and journals (basic level)",
           "Electronic invoicing",
           "Payment due dates",
         ],
@@ -235,7 +235,7 @@ window.TRANSLATIONS = {
       title: "Qué sé hacer",
       introBeforeDuration: "Sigo trabajando y llevo ",
       introAfterDuration:
-        " como desarrolladora de Microsoft Dynamics 365 Business Central, un ERP: el programa con el que una empresa gestiona su funcionamiento interno en un solo sitio, desde las ventas y las compras hasta la facturación, los proyectos, el personal y la contabilidad. Trabajar con él me ha dado una base sólida sobre cómo funciona una empresa y cómo se conectan sus áreas, y me gustaría seguir aprendiendo y especializarme si el puesto lo requiere. Ahora mismo mi trabajo es la programación, pero eso no limita lo que puedo hacer.",
+        " como desarrolladora de Microsoft Dynamics 365 Business Central, un ERP: el programa con el que una empresa gestiona su funcionamiento interno en un solo sitio, desde las ventas y las compras hasta la facturación, los proyectos, el personal y la contabilidad. Trabajar con él me ha dado conocimientos básicos de esas áreas y de cómo se conectan, y me gustaría seguir aprendiendo y especializarme si el puesto lo requiere. Ahora mismo mi trabajo es la programación, pero eso no limita lo que puedo hacer.",
       work: {
         title: "Algunas cosas que he hecho",
         items: [
@@ -243,7 +243,7 @@ window.TRANSLATIONS = {
           "Desarrollo de un módulo de gestión de proyectos",
           "APIs de RR. HH., proyectos y facturación",
           "Informes de albaranes y ventas",
-          "Gestión de datos de movimientos contables",
+          "Trabajo con movimientos y diarios contables (nivel básico)",
           "Facturación electrónica",
           "Vencimientos de pago",
         ],
