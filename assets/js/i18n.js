@@ -12,15 +12,15 @@ window.TRANSLATIONS = {
     meta: {
       title: "Cover letter of Lucía Esteban",
       description:
-        "Cover letter of Lucía Esteban Peña. Organized, detail-oriented, a good team player and open to new fields.",
+        "Lucía Esteban Peña: organized, detail-oriented, a team player and open to new fields.",
     },
     skipLink: "Skip to main content",
     nav: {
       expertise: "About me",
       ecosystem: "What I can do",
-      horizons: "What I am looking for",
+      horizons: "What I'm looking for",
       ai: "AI",
-      journey: "Journey",
+      journey: "Background",
       contact: "Contact",
       langToggleLabel: "Switch language",
       themeToggleLabel: "Toggle dark mode",
@@ -30,32 +30,32 @@ window.TRANSLATIONS = {
       name: "Lucía Esteban Peña",
       role: "",
       tagline:
-        "I am organized, detail-oriented and I enjoy working in a team. I currently work at a consulting firm, and I am looking for a new challenge where I can <strong>keep learning and give my best</strong>.",
+        "I'm organized and detail-oriented, and I enjoy being part of a team. I currently work at a consulting firm and I'm looking for a new challenge where I can <strong>keep learning and do my best work</strong>.",
       badgeRemote: "Remote or hybrid preferred",
       ctaPrimary: "Get to know me",
       ctaSecondary: "Let's talk",
-      photoAlt: "Portrait photo of Lucía Esteban Peña",
+      photoAlt: "Portrait of Lucía Esteban Peña",
       scrollHint: "Scroll to explore",
     },
     expertise: {
       eyebrow: "About me",
       title: "How I work",
-      intro: "This is what I am like day to day.",
+      intro: "What I'm like to work with.",
       items: {
-        balance: { title: "Team player", body: "I get on well with people and I like a positive working atmosphere. Wherever I have worked, I have felt part of the team very quickly, and I can also work independently when needed." },
-        organized: { title: "Organized", body: "I like to be organized. I note down deadlines, break the work into smaller tasks and set priorities so that nothing slips through the cracks. And when there is no time to be that thorough, I can still get things done." },
-        adapt: { title: "Adaptable", body: "Change does not scare me. I quickly get used to new tools, colleagues and ways of working." },
-        communication: { title: "Good with people", body: "I am sociable and I enjoy dealing with people. I also have experience dealing with clients." },
-        detail: { title: "Detail-oriented", body: "I like things to be done well, so I review my work carefully before considering it finished." },
-        learn: { title: "Eager to learn", body: "I enjoy learning new things. That is why I keep studying while I work." },
+        balance: { title: "Team player", body: "I get on well with people and value a good atmosphere at work. I have settled into every team quickly, and I'm just as comfortable working on my own when needed." },
+        organized: { title: "Organized", body: "I keep track of deadlines, break work into smaller tasks and set priorities so nothing slips through the cracks. When there's no time for detailed planning, I still get things done." },
+        adapt: { title: "Adaptable", body: "Change doesn't put me off. I quickly get used to new tools, colleagues and ways of working." },
+        communication: { title: "Good with people", body: "I'm sociable and enjoy working with people. I also have experience working with clients." },
+        detail: { title: "Detail-oriented", body: "I like to do things properly, so I check my work carefully before I call it finished." },
+        learn: { title: "Eager to learn", body: "I enjoy learning, which is why I'm still studying alongside my job." },
       },
     },
     ecosystem: {
       eyebrow: "Experience",
       title: "What I can do",
-      introBeforeDuration: "I am currently working as a Microsoft Dynamics 365 Business Central developer, and I have been doing so for ",
+      introBeforeDuration: "I have been working as a Microsoft Dynamics 365 Business Central developer for ",
       introAfterDuration:
-        ". Business Central is an ERP: the software a company uses to run its internal operations in one place, from sales and purchasing to invoicing, projects, human resources and accounting. Working with it has given me a solid foundation in how a company operates and how its areas connect, and I would be glad to build on it and specialize further if a role requires it. Right now my work is programming, but that does not limit what I can do.",
+        ". Business Central is an ERP system: software that brings a company's day-to-day operations together, from sales and purchasing to invoicing, projects, human resources and accounting. It has given me a solid grasp of how a business works and how its departments connect, and I'd be happy to build on that and specialize further if a role calls for it. My current job is in programming, but that isn't all I can do.",
       work: {
         title: "Some of the things I have done",
         items: [
@@ -63,7 +63,7 @@ window.TRANSLATIONS = {
           "Development of a project management module",
           "HR APIs",
           "Delivery note and sales reports",
-          "Ledger entries data management",
+          "Ledger entry data management",
           "Electronic invoicing",
           "Payment due dates",
         ],
@@ -74,7 +74,7 @@ window.TRANSLATIONS = {
       },
       professional: {
         title: "What I enjoy most",
-        items: ["Solving problems", "Organizing and planning", "Acquiring new skills"],
+        items: ["Solving problems", "Organizing and planning", "Learning new skills"],
       },
       additional: {
         title: "Training",
@@ -83,7 +83,7 @@ window.TRANSLATIONS = {
       languages: {
         title: "Languages",
         items: ["Spanish (native)", "English (fluent, B2-C1)"],
-        note: "If needed, I am willing to obtain the official C1 certificate.",
+        note: "I'm happy to take an official C1 exam if needed.",
       },
     },
     experience: {
@@ -96,52 +96,52 @@ window.TRANSLATIONS = {
     },
     horizons: {
       eyebrow: "Next step",
-      title: "What I am looking for",
+      title: "What I'm looking for",
       intro:
-        "I am currently working and wish to continue doing so, but I would like to get to know other environments and broaden my experience, somewhere I can contribute what I know and keep learning. I feel most comfortable working remotely or in a hybrid setup, although I am open to other options.",
-      sectorsTitle: "Fields that especially catch my attention",
+        "I'm currently employed and want to keep working, but I'd like to broaden my experience in a new environment where I can put my knowledge to use and keep learning. I prefer remote or hybrid work, although I'm open to other options.",
+      sectorsTitle: "Fields I'm especially interested in",
       sectors: ["Data management", "Administration", "Art", "Artificial intelligence"],
-      open: "Even so, <strong>I am open to any field</strong>. I enjoy discovering new worlds.",
+      open: "That said, <strong>I'm open to any field</strong>. I enjoy exploring new areas.",
     },
     ai: {
       eyebrow: "Looking ahead",
       title: "AI in my work",
       intro:
-        "I believe AI can be a great tool when you know how to use it and, above all, when to use it. In my work I use it every day as support for programming and data management, but <strong>I am always the one who decides and reviews the result</strong>. It does not replace what I know or my own judgment, and that is why I keep studying.",
+        "I believe AI is a great tool when you know how to use it and, above all, when to use it. I use it every day to support my programming and data work, but <strong>I always review the results and make the final call</strong>. It doesn't replace my knowledge or judgment, which is why I keep studying.",
     },
     journey: {
       eyebrow: "Journey",
       title: "Experience & education",
-      intro: "My path so far.",
+      intro: "My background so far.",
       items: {
         hospitality: {
           tag: "Professional",
           title: "Hospitality",
-          body: "My first job, where I learned to deal with customers.",
+          body: "My first job, where I learned how to look after customers.",
         },
         electronics: {
           tag: "Education (partial, not completed)",
           title: "Electronics and Industrial Automation Engineering",
           meta: "Partial studies, not completed: 2 years of study, Universidad Politécnica de Alcalá",
-          body: "My starting point on the way to software development.",
+          body: "This is where my path into software development began.",
         },
         dam: {
           tag: "Education",
-          title: "Advanced Vocational Training in Multiplatform Application Development (DAM)",
+          title: "Higher Vocational Diploma in Cross-Platform Application Development (DAM)",
           meta: "Completed",
-          body: "Advanced vocational qualification in software development.",
+          body: "Vocational qualification in software development.",
         },
         professional: {
           tag: "Professional (in progress)",
           role: "Business Central developer",
           companyFallback: "At a consultancy, with Microsoft Dynamics 365 Business Central",
-          versions: "Several projects and clients at once",
-          since: "Since {year} to the present",
+          versions: "Multiple projects and clients at the same time",
+          since: "{year} to present",
         },
         unir: {
           tag: "Education (in progress)",
           title: "Bachelor's Degree in Computer Engineering, UNIR",
-          body: "Online degree that I combine with my job.",
+          body: "An online degree I study alongside my job.",
         },
       },
     },
@@ -149,16 +149,16 @@ window.TRANSLATIONS = {
       eyebrow: "Beyond work",
       title: "My creative side",
       body:
-        "In my free time, what I enjoy most is music. I love singing and playing the guitar, and I also enjoy drawing, reading and playing video games. I think that creative side comes with me to work and helps me see things from a different point of view.",
+        "Music is my favorite way to spend my free time. I love singing and playing the guitar, and I also enjoy drawing, reading and video games. I think that creativity carries over into my work and helps me see things from a different angle.",
       body2:
-        "For me, art belongs to human beings. That is why I use AI as support when I program or work with data, but never to create art.",
+        "To me, art is something human. That's why I use AI to help with code and data, but never to create art.",
       photoAlt: "Mountain lake at sunset",
     },
     contact: {
       eyebrow: "Contact",
       title: "Let's talk",
       intro:
-        "If you think I could be a good fit for your team, write to me. I would be glad to meet you.",
+        "If you think I could be a good fit for your team, get in touch. I'd love to hear from you.",
       email: "Email",
       linkedin: "LinkedIn",
       cv: "Download CV",
@@ -173,7 +173,7 @@ window.TRANSLATIONS = {
         message: "Message",
         send: "Send message",
         sending: "Sending…",
-        success: "Thank you, your message has been sent. I will get back to you shortly.",
+        success: "Thank you, your message has been sent. I'll get back to you soon.",
         mailto: "Your email app should open with the message ready to send.",
         error: "The message could not be sent. Please try again or contact me directly by email.",
         missing: "Please fill in your name, email and message.",
