@@ -66,7 +66,7 @@
 
       var bubble = intro.querySelector(".intro-bubble");
       var musicToggle = intro.querySelector("[data-intro-music]");
-      var wantMusic = true;
+      var wantMusic = false;
       var entered = false;
       var timers = {};
 

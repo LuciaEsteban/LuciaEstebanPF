@@ -10,7 +10,7 @@
 window.TRANSLATIONS = {
   en: {
     meta: {
-      title: "LuciaEstebanPF",
+      title: "Cover letter of Lucía Esteban",
       description:
         "Cover letter of Lucía Esteban Peña. Organized, detail-oriented, a good team player and open to new fields.",
     },
@@ -98,7 +98,7 @@ window.TRANSLATIONS = {
       eyebrow: "Next step",
       title: "What I am looking for",
       intro:
-        "I am currently working and wish to continue doing so, but I would like to see more of the world and broaden my horizons, somewhere I can contribute what I know and keep learning. I feel most comfortable working remotely or in a hybrid setup, although I am open to other options.",
+        "I am currently working and wish to continue doing so, but I would like to get to know other environments and broaden my experience, somewhere I can contribute what I know and keep learning. I feel most comfortable working remotely or in a hybrid setup, although I am open to other options.",
       sectorsTitle: "Fields that especially catch my attention",
       sectors: ["Data management", "Administration", "Art", "Artificial intelligence"],
       open: "Even so, <strong>I am open to any field</strong>. I enjoy discovering new worlds.",
@@ -190,7 +190,7 @@ window.TRANSLATIONS = {
 
   es: {
     meta: {
-      title: "LuciaEstebanPF",
+      title: "Carta de presentación de Lucía Esteban",
       description:
         "Carta de presentación de Lucía Esteban Peña. Organizada, cuidadosa con los detalles, integrada en el equipo y abierta a nuevos ámbitos.",
     },
@@ -254,7 +254,7 @@ window.TRANSLATIONS = {
       },
       professional: {
         title: "Lo que más disfruto",
-        items: ["Resolver problemas", "Organizar y planificar", "Adquirir nuevas cualidades"],
+        items: ["Resolver problemas", "Organizar y planificar", "Adquirir nuevas habilidades"],
       },
       additional: {
         title: "Formación",
@@ -278,7 +278,7 @@ window.TRANSLATIONS = {
       eyebrow: "El siguiente paso",
       title: "Qué busco",
       intro:
-        "Actualmente sigo trabajando y quiero seguir haciéndolo, pero me gustaría descubrir más mundo y ampliarme, en un lugar donde aportar lo que sé y seguir aprendiendo. Me siento más cómoda en remoto o en híbrido, aunque estoy abierta a valorar otras opciones.",
+        "Actualmente sigo trabajando y quiero seguir haciéndolo, pero me gustaría conocer otros entornos y ampliar mi experiencia, en un lugar donde aportar lo que sé y seguir aprendiendo. Me siento más cómoda en remoto o en híbrido, aunque estoy abierta a valorar otras opciones.",
       sectorsTitle: "Ámbitos que me llaman especialmente la atención",
       sectors: ["Manejo de datos", "Administración", "Arte", "Inteligencia artificial"],
       open: "Aun así, <strong>estoy abierta a cualquier ámbito</strong>. Me gusta descubrir mundos nuevos.",
